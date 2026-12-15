@@ -1,0 +1,62 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. Logic as a representation tool",
+    "part": "2000 edition · Chapters"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Ontology: deciding what exists in the model",
+    "part": "2000 edition · Chapters"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Choosing knowledge representations",
+    "part": "2000 edition · Chapters"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Representing processes and change",
+    "part": "2000 edition · Chapters"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Purposes, contexts and agents",
+    "part": "2000 edition · Chapters"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Working with mixed kinds of knowledge",
+    "part": "2000 edition · Chapters"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Acquiring and sharing representations",
+    "part": "2000 edition · Chapters"
+  },
+  {
+    "file": "docs/appendix-a.md",
+    "title": "Appendix A. Three notations for logical commitments",
+    "part": "2000 edition · Appendices"
+  },
+  {
+    "file": "docs/appendix-b.md",
+    "title": "Appendix B. Designing a reusable category system",
+    "part": "2000 edition · Appendices"
+  },
+  {
+    "file": "docs/appendix-c.md",
+    "title": "Appendix C. Modeling and translating complete examples",
+    "part": "2000 edition · Appendices"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Cross-chapter review",
+    "part": "Guide"
+  }
+]
